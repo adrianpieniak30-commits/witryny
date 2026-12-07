@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Ankieta o filmach</title>
+    <style>
+        body {
+            background-color: #eeeeee;
+            font-family: Arial;
+        }
+
+        .formularz {
+            background-color: white;
+            width: 600px;
+            margin: 30px auto;
+            padding: 25px;
+            border: 1px solid gray;
+        }
+
+        h2 {
+            text-align: center;
+            color: #333333;
+        }
+
+        p {
+            margin-top: 20px;
+        }
+
+        input, select {
+            margin: 5px;
+        }
+
+        .przyciski {
+            margin-top: 30px;
+            text-align: center;
+        }
+
+        button {
+            padding: 8px 20px;
+            margin: 10px;
+            cursor: pointer;
+        }
+
+        .podpis {
+            text-align: right;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="formularz">
+
+    <h2>Ankieta o filmach</h2>
+
+    <form>
+
+        <p>
+            Twój ulubiony film?
+            <br>
+            <input type="text" name="film">
+        </p>
+
+        <p>
+            Jego gatunek?
+            <br>
+            <select name="gatunek">
+                <option>Akcja</option>
+                <option>Horror</option>
+                <option>Komedia</option>
+                <option>Romans</option>
+                <option>Fantasy</option>
+                <option>Inny</option>
+            </select>
+        </p>
+
+        <p>Preferowane przez ciebie gatunki:</p>
+
+        <input type="checkbox" name="gatunki" value="Akcja"> Akcja
+        <input type="checkbox" name="gatunki" value="Sci-Fi"> Sci-Fi
+        <input type="checkbox" name="gatunki" value="Horror"> Horror
+        <br>
+        <input type="checkbox" name="gatunki" value="Fantasy"> Fantasy
+        <input type="checkbox" name="gatunki" value="Komedia"> Komedia
+        <input type="checkbox" name="gatunki" value="Historyczny"> Historyczny
+        <br>
+        <input type="checkbox" name="gatunki" value="Romans"> Romans
+        <input type="checkbox" name="gatunki" value="Psychologiczny"> Psychologiczny
+        <input type="checkbox" name="gatunki" value="Thriller"> Thriller
+        <br>
+        <input type="checkbox" name="gatunki" value="Familijny"> Familijny
+        <input type="checkbox" name="gatunki" value="Kryminalny"> Kryminalny
+
+        <p>Wolisz oglądać sam/sama czy z kimś?</p>
+
+        <input type="radio" name="ogladanie" value="Sama"> Sama
+        <br>
+        <input type="radio" name="ogladanie" value="Z kimś"> Z kimś
+        <br>
+        <input type="radio" name="ogladanie" value="Nie mam zdania"> Nie mam zdania
+
+        <p>W jakim języku preferujesz oglądać?</p>
+
+        <select name="jezyk">
+            <option>Polski</option>
+            <option>Angielski</option>
+            <option>Niemiecki</option>
+            <option>Inny</option>
+        </select>
+
+        <p>Inny język?</p>
+        <input type="text" name="inny_jezyk">
+
+        <p>Z napisami czy nie?</p>
+
+        <select name="napisy">
+            <option>Z napisami</option>
+            <option>Bez napisów</option>
+            <option>Lektor</option>
+        </select>
+
+        <p>Ulubiony aktor</p>
+        <input type="text" name="aktor">
+
+        <p>Jak często oglądasz filmy?</p>
+
+        <input type="radio" name="czestosc" value="Codziennie"> Raz dziennie
+        <br>
+        <input type="radio" name="czestosc" value="Tydzien"> Raz w tygodniu
+        <br>
+        <input type="radio" name="czestosc" value="Miesiac"> Raz na miesiąc
+        <br>
+        <input type="radio" name="czestosc" value="Rzadko"> Nie oglądam regularnie
+
+        <div class="przyciski">
+            <button type="submit">Wyślij</button>
+            <button type="reset">Wyczyść</button>
+        </div>
+
+    </form>
+
+    <div class="podpis">
+        Adrian Pieniak 2F
+    </div>
+
+</div>
+
+</body>
+</html>
